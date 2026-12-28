@@ -9,4 +9,6 @@ import {dataset, projectId} from './env'
 export default defineCliConfig({
   api: {projectId, dataset},
   studioHost: 'kazskyron',
+  // Чтобы `npm run deploy` обновлял этот же редактор, а не спрашивал, какой
+  deployment: {appId: 'foqpwyqai5g4f43rak1wva03', autoUpdates: false},
 })
