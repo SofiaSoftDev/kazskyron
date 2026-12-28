@@ -1,0 +1,89 @@
+[
+ {
+  "_id": "news-freedom-delivery",
+  "publishedAt": "2026-12-22",
+  "title": {
+   "ru": "Freedom хочет максимально снизить стоимость доставки дронами в Казахстане",
+   "kz": "Freedom Қазақстанда дронмен жеткізу құнын барынша төмендетпек",
+   "en": "Freedom aims to cut the cost of drone delivery in Kazakhstan as far as possible"
+  },
+  "category": {
+   "ru": "Доставка",
+   "kz": "Жеткізу",
+   "en": "Delivery"
+  },
+  "image": "photos/news-3.jpg",
+  "alt": {
+   "ru": "Грузовой дрон несёт посылку на тросе",
+   "kz": "Жүк дроны посылканы арқанмен тасып барады",
+   "en": "A cargo drone carrying a parcel on a tether"
+  },
+  "body": {
+   "ru": "Freedom Lifestyle Group развивает доставку дронами в Алматы. К началу декабря выполнено больше 3 тысяч заказов, в ТРЦ MEGA Park заработал первый казахстанский дрономат, а на улицах появились робокурьеры.\n\nСейчас у компании три дрона-доставщика, в следующем году флот планируют увеличить до 20. Себестоимость доставки должна снизиться с 15–18 тысяч до 3 750 тенге, а после перехода на полностью автономные полёты — до 500 тенге.\n\nГотовых операторов третьей категории для грузовых беспилотников на рынке почти не было, поэтому компания одной из первых в Казахстане начала обучать их сама.",
+   "kz": "Freedom Lifestyle Group Алматыда дронмен жеткізуді дамытып жатыр. Желтоқсанның басына қарай 3 мыңнан астам тапсырыс орындалды, MEGA Park сауда орталығында алғашқы қазақстандық дрономат іске қосылды, ал көшелерде робокурьерлер пайда болды.\n\nҚазір компанияда үш жеткізуші дрон бар, келесі жылы паркті 20-ға дейін көбейту жоспарланған. Жеткізудің өзіндік құны 15–18 мыңнан 3 750 теңгеге дейін, ал толық автономды ұшуға көшкеннен кейін 500 теңгеге дейін төмендеуі тиіс.\n\nНарықта жүк тасымалдайтын ұшқышсыз аппараттарға арналған үшінші санатты дайын операторлар жоқтың қасы еді, сондықтан компания Қазақстанда алғашқылардың бірі болып оларды өзі оқыта бастады.",
+   "en": "Freedom Lifestyle Group is expanding drone delivery in Almaty. By early December it had completed more than 3,000 orders, the first Kazakhstani drone locker opened at the MEGA Park mall, and delivery robots appeared on the streets.\n\nThe company currently has three delivery drones and plans to grow the fleet to 20 next year. The cost of a delivery is expected to fall from 15–18 thousand to 3,750 tenge, and to 500 tenge once flights become fully autonomous.\n\nThere were almost no ready-made category 3 operators for cargo drones on the market, so the company became one of the first in Kazakhstan to train them itself."
+  },
+  "source": {
+   "name": "Forbes Kazakhstan",
+   "url": "https://forbes.kz/articles/freedom-hochet-maksimalno-snizit-stoimost-dostavki-dronami-v-kazahstane"
+  }
+ },
+ {
+  "_id": "news-drone-production",
+  "publishedAt": "2026-12-20",
+  "title": {
+   "ru": "Казахстан нацеливается на развитие собственного производства беспилотников",
+   "kz": "Қазақстан ұшқышсыз аппараттардың өз өндірісін дамытуды көздеп отыр",
+   "en": "Kazakhstan sets sights on domestic drone production"
+  },
+  "category": {
+   "ru": "Производство",
+   "kz": "Өндіріс",
+   "en": "Production"
+  },
+  "image": "photos/news-1.jpg",
+  "alt": {
+   "ru": "Сборка дронов в цехе",
+   "kz": "Цехта дрондарды құрастыру",
+   "en": "Drones being assembled in a workshop"
+  },
+  "body": {
+   "ru": "Министерство промышленности и строительства изучает, как расширить выпуск беспилотников и систем противодействия дронам в Казахстане: привлечь местные предприятия и увеличить долю отечественных комплектующих.\n\nСовещание провёл заместитель премьер-министра — министр промышленности и строительства Ермаганбет Булекпаев. Обсудили промышленную кооперацию с отечественными производителями, информационную безопасность и использование технологического потенциала страны. Участники отметили, что государству и бизнесу нужно работать теснее.",
+   "kz": "Өнеркәсіп және құрылыс министрлігі Қазақстанда ұшқышсыз аппараттар мен дронға қарсы жүйелер шығаруды қалай кеңейтуге болатынын зерделеп жатыр: жергілікті кәсіпорындарды тарту және отандық құрамдас бөліктердің үлесін арттыру.\n\nКеңесті Премьер-Министрдің орынбасары — өнеркәсіп және құрылыс министрі Ермағамбет Бөлекпаев өткізді. Отандық өндірушілермен өнеркәсіптік кооперация, ақпараттық қауіпсіздік және елдің технологиялық әлеуетін пайдалану талқыланды. Қатысушылар мемлекет пен бизнес тығызырақ жұмыс істеуі керек екенін атап өтті.",
+   "en": "The Ministry of Industry and Construction is studying how to expand the production of drones and counter-drone systems in Kazakhstan by involving local companies and increasing the share of domestically made components.\n\nThe meeting was chaired by Deputy Prime Minister and Minister of Industry and Construction Yermaganbet Bulekpayev. Participants discussed industrial cooperation with domestic manufacturers, information security and the use of the country's technological potential, and stressed the need for closer work between government and business."
+  },
+  "source": {
+   "name": "Kazinform",
+   "url": "https://qazinform.com/news/kazakhstan-sets-sights-on-domestic-drone-production-d5576b"
+  }
+ },
+ {
+  "_id": "news-uas-regulation",
+  "publishedAt": "2026-12-14",
+  "title": {
+   "ru": "В Казахстане предложен системный подход к развитию беспилотных технологий",
+   "kz": "Қазақстанда ұшқышсыз технологияларды дамытудың жүйелі тәсілі ұсынылды",
+   "en": "Kazakhstan proposes a systematic approach to developing unmanned technologies"
+  },
+  "category": {
+   "ru": "Регулирование",
+   "kz": "Реттеу",
+   "en": "Regulation"
+  },
+  "image": "photos/news-2.jpg",
+  "alt": {
+   "ru": "Оператор с пультом управляет дроном",
+   "kz": "Оператор пультпен дронды басқарып тұр",
+   "en": "An operator flying a drone with a remote controller"
+  },
+  "body": {
+   "ru": "10 декабря заместитель премьер-министра — министр искусственного интеллекта и цифрового развития Жаслан Мадиев провёл совещание о развитии беспилотных авиационных систем. В нём участвовали госорганы и АО «Авиационная администрация Казахстана».\n\nМинистерство предложило подход, который охватывает весь жизненный цикл беспилотников — от производства и импорта до эксплуатации, экспорта или утилизации. Среди мер — упрощение сертификации и регистрации БАС, отказ от дублирующих процедур и сквозной электронный учёт.\n\nПредложено также модернизировать подготовку операторов: расширить обучение в профильных учебных центрах, вузах и колледжах и учитывать разницу между личным и коммерческим использованием дронов. Кроме того, планируется единая цифровая инфраструктура отрасли и система управления беспилотным воздушным движением (UTM).\n\nМинистерству поручено доработать предложения вместе с госорганами и внести согласованную позицию в Аппарат Правительства.",
+   "kz": "10 желтоқсанда Премьер-Министрдің орынбасары — жасанды интеллект және цифрлық даму министрі Жаслан Мәдиев ұшқышсыз авиациялық жүйелерді дамыту жөнінде кеңес өткізді. Оған мемлекеттік органдар мен «Қазақстанның авиациялық әкімшілігі» АҚ қатысты.\n\nМинистрлік ұшқышсыз аппараттардың бүкіл өмірлік циклін — өндіріс пен импорттан бастап пайдалану, экспорт немесе кәдеге жаратуға дейін қамтитын тәсіл ұсынды. Шаралардың қатарында — ҰАЖ-ды сертификаттау мен тіркеуді жеңілдету, қайталанатын рәсімдерден бас тарту және өтпелі электрондық есепке алу.\n\nСондай-ақ операторларды даярлауды жаңғырту ұсынылды: бейінді оқу орталықтарында, жоғары оқу орындары мен колледждерде оқытуды кеңейту және дрондарды жеке және коммерциялық пайдаланудың айырмашылығын ескеру. Бұдан бөлек, саланың бірыңғай цифрлық инфрақұрылымы мен ұшқышсыз әуе қозғалысын басқару жүйесі (UTM) жоспарланып отыр.\n\nМинистрлікке ұсыныстарды мемлекеттік органдармен бірге пысықтап, келісілген ұстанымды Үкімет Аппаратына енгізу тапсырылды.",
+   "en": "On 10 December, Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev held a meeting on the development of unmanned aircraft systems, attended by government agencies and Aviation Administration of Kazakhstan JSC.\n\nThe ministry proposed an approach covering the entire life cycle of drones — from manufacturing and import to operation, export or disposal. The measures include simpler certification and registration of UAS, removing duplicate procedures and end-to-end electronic records.\n\nIt was also proposed to modernise operator training: expand training at specialised centres, universities and colleges, and take into account the difference between personal and commercial drone use. A unified digital infrastructure for the industry and an unmanned traffic management system (UTM) are also planned.\n\nThe ministry was instructed to refine the proposals together with government agencies and submit an agreed position to the Government Office."
+  },
+  "source": {
+   "name": "gov.kz",
+   "url": "https://www.gov.kz/org/maidd/press/news/details/1348418?lang=ru"
+  }
+ }
+]

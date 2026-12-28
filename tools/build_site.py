@@ -6,6 +6,7 @@
 
 Стили: assets/site.css (из макета), assets/motion.css (анимации, меню и панель на телефоне).
 Скрипты: assets/anim.js (появление блоков, шторка между страницами), assets/ui.js (меню, вопросы, форма и т. п.).
+assets/news.js подгружает новости из Sanity (редактор — studio/, https://kazskyron.sanity.studio).
 
 Языки: русский — в корне, казахский — в kz/, английский — в en/. Исходники страниц на русском;
 переводы — design/v2/i18n/kz.json и en.json: русский текст (как в исходнике, пробелы схлопнуты) → перевод.
@@ -72,6 +73,7 @@ HEAD = """<!DOCTYPE html>
 {head_script}
 <script src="{anim_js}" defer></script>
 <script src="{ui_js}" defer></script>
+<script src="{news_js}" defer></script>
 </head>
 <body>
 """
@@ -176,6 +178,7 @@ def build(page: str, code: str = "ru", missing: "set | None" = None) -> str:
         motion_css=versioned("assets/motion.css"),
         anim_js=versioned("assets/anim.js"),
         ui_js=versioned("assets/ui.js"),
+        news_js=versioned("assets/news.js"),
         head_script=HEAD_SCRIPT,
     )
     html = "\n".join([head + part("sprite.html"), header, body, part("footer.html"), "</body>\n</html>\n"])

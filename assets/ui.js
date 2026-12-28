@@ -116,13 +116,14 @@
     d._anim = a;
     a.onfinish = () => { d._anim = null; d.classList.remove('anim'); if (!open) d.open = false; };
   };
-  $$('details').forEach((d) => {
-    const summary = $('summary', d);
+  // Через document, а не на каждом блоке: так работают и новости, которые assets/news.js
+  // подгружает из Sanity уже после загрузки страницы.
+  document.addEventListener('click', (e) => {
+    const summary = e.target.closest('details > summary');
     if (!summary) return;
-    summary.addEventListener('click', (e) => {
-      e.preventDefault();
-      toggle(d, !(d._target ?? d.open));
-    });
+    e.preventDefault();
+    const d = summary.parentElement;
+    toggle(d, !(d._target ?? d.open));
   });
 
   // «Раскрыть все модули»
@@ -144,9 +145,10 @@
   });
 
   // Новости: «Читать →» / «Свернуть ↑»
-  $$('.news article details').forEach((d) => {
-    d.addEventListener('toggle', () => { $('summary', d).textContent = d.open ? L.fold : L.read; });
-  });
+  document.addEventListener('toggle', (e) => {
+    const d = e.target;
+    if (d.matches && d.matches('.news article details')) $('summary', d).textContent = d.open ? L.fold : L.read;
+  }, true);
 
   // --- Типы БАС: прокрутка стрелками и клавишами ---
   const types = $('#types');
