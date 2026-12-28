@@ -67,7 +67,7 @@ python3 tools/build_site.py
 
 **Пригласить редактора:** https://www.sanity.io/manage/project/02sqbte0 → Members → Invite, роль Editor. Приглашает владелец проекта.
 
-**Как устроено.** Сайт статичный (GitHub Pages), сервера нет, поэтому новости загружает сам браузер из Sanity по открытому API, без ключа — это делает `assets/news.js`. В HTML (`design/v2/partials/news.html`) лежат три новости как запасной вариант: они видны, пока ответ Sanity не пришёл, и остаются, если Sanity недоступен или в нём нет ни одной новости. Разрешённые адреса сайта для запросов (CORS): `https://sofiasoftdev.github.io` и `http://localhost:8731`. Если у сайта появится свой домен, его нужно добавить: `cd studio && npx sanity cors add https://домен --no-credentials`.
+**Как устроено.** Сайт статичный — готовые HTML-файлы без своей серверной части, поэтому новости загружает сам браузер из Sanity по открытому API, без ключа — это делает `assets/news.js`. В HTML (`design/v2/partials/news.html`) лежат три новости как запасной вариант: они видны, пока ответ Sanity не пришёл, и остаются, если Sanity недоступен или в нём нет ни одной новости. Разрешённые адреса сайта для запросов (CORS): `https://kazskyron.com` и `http://localhost:8731`. Если сайт переедет на другой адрес, его нужно добавить, иначе останутся новости из HTML: `cd studio && npx sanity cors add https://домен --no-credentials`.
 
 **Редактор** — папка `studio/` (Sanity Studio: поля новости в `schema.ts`). Запуск на своём компьютере: `cd studio && npm install && npm run dev` (откроется на http://localhost:3333). Выложить изменения редактора: `npm run deploy`. Первичный перенос трёх новостей: `npx sanity exec seed/import.mjs --with-user-token` (повторный запуск их перезапишет, дублей не будет).
 
